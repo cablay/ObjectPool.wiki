@@ -6,7 +6,7 @@ TODO
 ## Static Functions
 <table>
 <tr>
-        <td>Despawn</td>
+        <td>[Despawn][1]</td>
         <td>Returns an object to the pool target.</td>
     </tr>
     <tr>
@@ -39,3 +39,4 @@ TODO
     </tr>
 </table>
 
+[1]: https://github.com/cablay/ObjectPool/wiki/ObjectPool.Despawn
