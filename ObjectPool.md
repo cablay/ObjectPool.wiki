@@ -3,6 +3,14 @@
 ## Description
 TODO
 
+##Enumerations
+<table>
+    <tr>
+        <td>PoolProperties</td>
+        <td>Pool properties that can be queried.</td>
+    </tr>
+</table>
+
 ## Static Variables
 <table>
     <tr>
