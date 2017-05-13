@@ -10,7 +10,7 @@ TODO
         <td>Returns an object to the pool target.</td>
     </tr>
     <tr>
-        <td>DespawnAll</td>
+        <td>DespawnPool</td>
         <td>Returns all spawned objects to the pool target.</td>
     </tr>
     <tr>
@@ -24,6 +24,10 @@ TODO
     <tr>
         <td>DontDestroyOnLoad</td>
         <td>Makes the pool target not be destroyed automatically when loading a new scene.</td>
+    </tr>
+    <tr>
+        <td>LimitPoolSize</td>
+        <td>Limits the total number of objects in a pool.</td>
     </tr>
     <tr>
         <td>Prewarm</td>
