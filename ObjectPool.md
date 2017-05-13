@@ -3,7 +3,7 @@
 ## Description
 TODO
 
-##Enumerations
+## Enumerations
 <table>
     <tr>
         <td>PoolProperties</td>
