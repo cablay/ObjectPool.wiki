@@ -26,6 +26,10 @@ TODO
         <td>Makes the pool target not be destroyed automatically when loading a new scene.</td>
     </tr>
     <tr>
+        <td>GetProperty</td>
+        <td>Returns an integer representing the value of the requested property of a pool.</td>
+    </tr>
+    <tr>
         <td>LimitPoolSize</td>
         <td>Limits the total number of objects in a pool.</td>
     </tr>
