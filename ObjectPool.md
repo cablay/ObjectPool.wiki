@@ -3,6 +3,18 @@
 ## Description
 TODO
 
+## Static Variables
+<table>
+    <tr>
+        <td>defaultMaxPoolSize</td>
+        <td>Default max size for all new pools created.</td>
+    </tr>
+    <tr>
+        <td>logger</td>
+        <td>Logger used by ObjectPool and its associated classes.</td>
+    </tr>
+</table>
+
 ## Static Functions
 <table>
 <tr>
