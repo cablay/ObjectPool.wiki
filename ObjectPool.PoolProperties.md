@@ -2,7 +2,7 @@
 enumeration
 
 ## Description
-Pool properties that can be queried.
+Pool properties that can be queried. Used for [ObjectPool.GetProperties][2].
 
 ## Variables
 <table>
@@ -25,3 +25,4 @@ Pool properties that can be queried.
 </table>
 
 [1]: https://github.com/cablay/ObjectPool/wiki/ObjectPool
+[2]: https://github.com/cablay/ObjectPool/wiki/ObjectPool.GetProperty
