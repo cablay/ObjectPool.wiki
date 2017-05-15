@@ -6,7 +6,7 @@ TODO
 ## Enumerations
 <table>
     <tr>
-        <td>PoolProperties</td>
+        <td><a href="https://github.com/cablay/ObjectPool/wiki/ObjectPool.PoolProperties">PoolProperties</a></td>
         <td>Pool properties that can be queried.</td>
     </tr>
 </table>
