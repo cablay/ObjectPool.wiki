@@ -24,7 +24,4 @@ Pool properties that can be queried.
     </tr>
 </table>
 
-## Description
-Returns an object to the pool target.
-
 [1]: https://github.com/cablay/ObjectPool/wiki/ObjectPool
