@@ -38,7 +38,7 @@ TODO
         <td>Removes the pool target.</td>
     </tr>
     <tr>
-        <td<a href="https://github.com/cablay/ObjectPool/wiki/ObjectPool.DoDestroyOnLoad">>DoDestroyOnLoad</a></td>
+        <td><a href="https://github.com/cablay/ObjectPool/wiki/ObjectPool.DoDestroyOnLoad">DoDestroyOnLoad</a></td>
         <td>Makes the pool target be destroyed automatically when loading a new scene.</td>
     </tr>
     <tr>
