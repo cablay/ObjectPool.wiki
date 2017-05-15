@@ -1,7 +1,8 @@
 # ObjectPool
+class
 
 ## Description
-TODO
+A static class for all pooling operations.
 
 ## Enumerations
 <table>
