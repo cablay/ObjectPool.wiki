@@ -1,3 +1,4 @@
+# [ObjectPool][1].PoolProperties
 enumeration
 
 ## Description
