@@ -15,7 +15,7 @@ public static void **Despawn**([GameObject][2] **obj**, float **t** = 0.0F);
 </table>
 
 ## Description
-Returns an object to the pool target.
+Despawns a pooled GameObject, deactivating it and returning it to the pool.
 
 [1]: https://github.com/cablay/ObjectPool/wiki/ObjectPool
 [2]: https://docs.unity3d.com/ScriptReference/GameObject.html
