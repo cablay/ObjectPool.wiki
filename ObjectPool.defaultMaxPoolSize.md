@@ -2,6 +2,7 @@
 public static int defaultMaxPoolSize
 
 ## Description
-Default max size for all new pools created. int.MaxSize by default.
+Default max size for all new pools created. int.[MaxValue][2] by default.
 
 [1]: https://github.com/cablay/ObjectPool/wiki/ObjectPool
+[2]: https://msdn.microsoft.com/en-us/library/system.int32.maxvalue(v=vs.110).aspx
