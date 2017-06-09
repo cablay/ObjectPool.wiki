@@ -15,7 +15,7 @@ public static void **GetProperty**([GameObject][2] **original**, [PoolProperties
 </table>
 
 ## Description
-Returns an integer representing the value of the requested property of the pool made from original.
+Returns an integer representing the value of the requested property of the pool made from original.  
 Returns null if invalid arguments are used.
 
 [1]: https://github.com/cablay/ObjectPool/wiki/ObjectPool
