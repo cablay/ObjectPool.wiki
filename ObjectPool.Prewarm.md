@@ -1,6 +1,6 @@
 # [ObjectPool][1].Prewarm
 
-public static void **Prewarm**([GameObject][2] **original**, int**numObjs**);
+public static void **Prewarm**([GameObject][2] **original**, int **numObjs**);
 
 ## Parameters
 <table>
