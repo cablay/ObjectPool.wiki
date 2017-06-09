@@ -5,7 +5,7 @@ public static void **Prewarm**([GameObject][2] **original**, int **numObjs**);
 ## Parameters
 <table>
     <tr>
-        <td><b>obj</b></td>
+        <td><b>original</b></td>
         <td>The existing GameObject that you've made a pool from.</td>
     </tr>
     <tr>
