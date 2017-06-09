@@ -9,7 +9,7 @@ public static void **Prewarm**([GameObject][2] **original**, int **numObjs**);
         <td>The existing GameObject that you've made a pool from.</td>
     </tr>
     <tr>
-        <td><b>t</b></td>
+        <td><b>numObjs</b></td>
         <td>The number of deactivated clones of original you wish to add to the pool.</td>
     </tr>
 </table>
